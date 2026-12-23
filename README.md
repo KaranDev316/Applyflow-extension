@@ -1,8 +1,6 @@
 # ApplyFlow
 
-ApplyFlow is a Chrome extension that helps job seekers move through repetitive job applications faster. It stores reusable profile details locally, detects supported application platforms, autofills common fields, attaches saved documents, and keeps a lightweight history of applications.
-
-This project demonstrates my ability to build a real browser-extension workflow with React, Chrome Extension Manifest V3, content scripts, runtime messaging, browser storage, form automation, and test coverage.
+ApplyFlow is a Chrome extension that fills in Greenhouse and Lever job applications from a profile stored in your browser. It can attach a saved resume on Greenhouse and keeps a history of where you applied. You review and submit every application yourself.
 
 ![ApplyFlow extension showing Greenhouse support, job autofill, and application tracking](public/applyflow.png)
 
@@ -141,14 +139,4 @@ npm run lint
 
 ## Current Status
 
-ApplyFlow is an MVP focused on reliable autofill and application tracking for Greenhouse and Lever. Future improvements could include broader platform support, encrypted sync, richer analytics, and more advanced document handling.
-
-## What This Project Shows
-
-- Chrome extension architecture with Manifest V3
-- React popup UI design for constrained browser-extension space
-- Content-script automation against third-party web apps
-- Local persistence with Chrome storage APIs
-- Form field detection and autofill logic
-- Testable utility and storage layers
-- Product thinking around user control, privacy, and workflow speed
+ApplyFlow is a working MVP for Greenhouse and Lever. The lint and test checks in GitHub Actions currently fail, and fixing them comes before support for more platforms.
